@@ -11,7 +11,7 @@ I obtained my Bachelor's degree in Political Science and International Relations
 I'm a curious and open-minded person who enjoys exploring different subjects, learning new things and connecting with people.
 
 ---
-### :briefcase: Work experience:
+### Work experience:
 
 - Procurement and costumer management
 - Administrative work and document management
