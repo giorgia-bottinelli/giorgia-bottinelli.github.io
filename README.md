@@ -1,10 +1,24 @@
-## Hi everyone !
+## Hi everyone ! 
 
 <div align="right">
   <img src="./imgs/SAM_4829.jpg" width="19%">
 </div>
 
-I'm Giorgia Bottinelli, a first year master student at [University of Milan](https://www.unimi.it/it/corsi/laurea-magistrale/comunicazione-pubblica-e-dimpresa-com) in Corporate Communication (COM course).
+I'm **Giorgia Bottinelli**, a first-year Master's student at [University of Milan](https://www.unimi.it/it/corsi/laurea-magistrale/comunicazione-pubblica-e-dimpresa-com), specialising in Corporate Communication (COM course).
 
-I took my bachelor degree at [University of Pavia](https://sp.cdl.unipv.it/it) in Political Science and International Relations. 
+I obtained my Bachelor's degree in Political Science and International Relations at the  [University of Pavia](https://sp.cdl.unipv.it/it). 
+
+I'm a curious and open-minded person who enjoys exploring different subjects, learning new things and connecting with people.
+
+---
+
+
+
+
+### Artists on repeat and some of my favourite ever:
+
+- [Gigi Perez](https://open.spotify.com/intl-it/artist/1iCnM8foFssWlPRLfAbIwo)
+- [Erin Lecount](https://open.spotify.com/intl-it/artist/1h6v3Gd5Ub1xmiSMq0X5f3)
+- [Hozier](https://open.spotify.com/intl-it/artist/2FXC3k01G6Gw61bmprjgqS)
+- [Noah Kahan](https://open.spotify.com/intl-it/artist/2RQXRUsr4IW1f3mKyKsy4B)
 
