@@ -11,11 +11,15 @@ I obtained my Bachelor's degree in Political Science and International Relations
 I'm a curious and open-minded person who enjoys exploring different subjects, learning new things and connecting with people.
 
 ---
+### :briefcase: Work experience:
 
+- Procurement and costumer management
+- Administrative work and document management
+- Hospitality and costumer service
+These experiences helped me build strong communication, organisational, team-work and problem-solving skills..
+---
 
-
-
-### Artists on repeat and some of my favourite ever:
+### Some of my favourite that I have on repeat:
 
 - [Gigi Perez](https://open.spotify.com/intl-it/artist/1iCnM8foFssWlPRLfAbIwo)
 - [Erin Lecount](https://open.spotify.com/intl-it/artist/1h6v3Gd5Ub1xmiSMq0X5f3)
