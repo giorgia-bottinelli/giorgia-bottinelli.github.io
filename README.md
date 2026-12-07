@@ -16,7 +16,8 @@ I'm a curious and open-minded person who enjoys exploring different subjects, le
 - Procurement and costumer management
 - Administrative work and document management
 - Hospitality and costumer service
-These experiences helped me build strong communication, organisational, team-work and problem-solving skills..
+These experiences helped me build strong communication, organisational, team-work and problem-solving skills
+
 ---
 
 ### Some of my favourite that I have on repeat:
