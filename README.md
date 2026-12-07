@@ -20,7 +20,7 @@ These experiences helped me build strong communication, organisational, team-wor
 
 ---
 
-### Some of my favourite that I have on repeat:
+### Some of my favourite artist that I have on repeat:
 
 - [Gigi Perez](https://open.spotify.com/intl-it/artist/1iCnM8foFssWlPRLfAbIwo)
 - [Erin Lecount](https://open.spotify.com/intl-it/artist/1h6v3Gd5Ub1xmiSMq0X5f3)
