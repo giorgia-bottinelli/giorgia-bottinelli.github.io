@@ -22,8 +22,8 @@ These experiences helped me build strong communication, organisational, team-wor
 
 ### Some of my favourite artist that I have on repeat:
 
-- [Gigi Perez](https://open.spotify.com/intl-it/artist/1iCnM8foFssWlPRLfAbIwo)
-- [Erin Lecount](https://open.spotify.com/intl-it/artist/1h6v3Gd5Ub1xmiSMq0X5f3)
-- [Hozier](https://open.spotify.com/intl-it/artist/2FXC3k01G6Gw61bmprjgqS)
-- [Noah Kahan](https://open.spotify.com/intl-it/artist/2RQXRUsr4IW1f3mKyKsy4B)
+- [Gigi Perez](https://open.spotify.com/intl-it/artist/1iCnM8foFssWlPRLfAbIwo){:target="_blank"}
+- [Erin Lecount](https://open.spotify.com/intl-it/artist/1h6v3Gd5Ub1xmiSMq0X5f3){:target="_blank"}
+- [Hozier](https://open.spotify.com/intl-it/artist/2FXC3k01G6Gw61bmprjgqS){:target="_blank"}
+- [Noah Kahan](https://open.spotify.com/intl-it/artist/2RQXRUsr4IW1f3mKyKsy4B){:target="_blank"}
 
