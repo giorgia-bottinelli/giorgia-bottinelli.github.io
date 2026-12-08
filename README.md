@@ -4,9 +4,9 @@
   <img src="./imgs/SAM_4829.jpg" width="19%">
 </div>
 
-I'm **Giorgia Bottinelli**, a first-year Master's student at [University of Milan](https://www.unimi.it/it/corsi/laurea-magistrale/comunicazione-pubblica-e-dimpresa-com), specialising in Corporate Communication (COM course).
+I'm **Giorgia Bottinelli**, a first-year Master's student at [University of Milan](https://www.unimi.it/it/corsi/laurea-magistrale/comunicazione-pubblica-e-dimpresa-com){:target="_blank"}, specialising in Corporate Communication (COM course).
 
-I obtained my Bachelor's degree in Political Science and International Relations at the  [University of Pavia](https://sp.cdl.unipv.it/it). 
+I obtained my Bachelor's degree in Political Science and International Relations at the  [University of Pavia](https://sp.cdl.unipv.it/it){:target="_blank"}. 
 
 I'm a curious and open-minded person who enjoys exploring different subjects, learning new things and connecting with people.
 
